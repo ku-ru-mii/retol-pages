@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>サポート｜Retol（レトル）</title>
+<meta name="description" content="Retol（レトル）のサポートページ。よくある質問とお問い合わせ先。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Old+Mincho:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #fffdf4;
+    --ink: #3a3230;
+    --cover: #7a2230;
+    --accent: #6f4e37;
+    --line: #e5dcc8;
+    --grid: rgba(111, 78, 55, 0.055);
+    --soft: #faf5e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background-color: #f3ecdc;
+    background-image:
+      linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 24px 24px;
+    color: var(--ink);
+    font-family: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    font-size: 16px;
+    line-height: 1.9;
+    -webkit-text-size-adjust: 100%;
+  }
+  .sheet {
+    max-width: 720px;
+    margin: 24px auto;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    box-shadow: 0 2px 10px rgba(58, 50, 48, 0.10);
+    padding: 40px 28px 32px;
+  }
+  @media (max-width: 560px) {
+    .sheet { margin: 0 auto; border: none; border-radius: 0; box-shadow: none; padding: 28px 20px 24px; }
+  }
+  h1 {
+    font-family: "Zen Old Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--cover);
+    margin: 0 0 2px;
+  }
+  .reading { font-size: 14px; color: var(--accent); letter-spacing: 0.2em; margin: 0 0 16px; }
+  .catch {
+    font-family: "Zen Old Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+    font-size: 17px;
+    color: var(--accent);
+    border-top: 3px double var(--cover);
+    border-bottom: 1px solid var(--line);
+    padding: 12px 0;
+    margin: 0 0 20px;
+  }
+  h2 {
+    font-family: "Zen Old Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--cover);
+    border-bottom: 3px double var(--cover);
+    padding-bottom: 8px;
+    margin: 36px 0 16px;
+  }
+  p { margin: 0 0 12px; }
+  a { color: var(--cover); }
+  .toc {
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 14px 20px;
+    margin: 0 0 8px;
+  }
+  .toc p { margin: 0 0 4px; font-weight: 700; color: var(--accent); }
+  .toc ul { margin: 0; padding-left: 20px; }
+  .toc li { margin: 2px 0; }
+  .qa {
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: #fffefa;
+    padding: 14px 18px 6px;
+    margin: 0 0 14px;
+  }
+  .qa .q { font-weight: 700; color: var(--accent); margin: 0 0 6px; }
+  .qa .a { margin: 0 0 10px; }
+  .contact {
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 16px 20px 8px;
+  }
+  .contact .addr { font-size: 18px; font-weight: 700; }
+  footer {
+    margin-top: 40px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    font-size: 14px;
+  }
+  footer p { margin: 0 0 6px; }
+</style>
+</head>
+<body>
+<main class="sheet">
+  <h1>Retol</h1>
+  <p class="reading">レ ト ル</p>
+  <p class="catch">行きたい！を保存して、撮って「返信」する地図</p>
+
+  <p>Retol（レトル）は、「行ってみたい場所」を自分の地図にまとめ、訪れた記録を写真で残せるアプリです。Instagramなどで保存した場所を共有して取り込み、行ったら写真で「返信」するように記録していきます。</p>
+  <p>アカウント登録は不要で、あなたのスポット・メモ・写真・訪問記録は、すべてお使いの端末の中だけに保存されます。</p>
+
+  <div class="toc">
+    <p>目次</p>
+    <ul>
+      <li><a href="#faq">よくある質問</a></li>
+      <li><a href="privacy.html">プライバシーポリシー</a></li>
+      <li><a href="#contact">お問い合わせ</a></li>
+    </ul>
+  </div>
+
+  <h2 id="faq">よくある質問</h2>
+
+  <div class="qa">
+    <p class="q">Q. 場所はどうやって登録するの？</p>
+    <p class="a">A. InstagramやGoogleマップなどから場所の投稿・ページをRetolへ共有すると、場所の名前の手がかりを読み取って地図にピンが立ちます。投稿のリンクを貼り付けて取り込むこともできます。歯車メニューから手動で登録することもできます。</p>
+  </div>
+
+  <div class="qa">
+    <p class="q">Q. アプリを開いたら地図にピンがありません。</p>
+    <p class="a">A. Retolは「自分で作る地図」です。最初からピンは立っていません。保存した場所が、作り手のデータにあるレトロスポットと一致すると、その場所の詳しい情報が見られるようになります。エリアパックを購入すると、そのエリアのスポットのピンと詳細が地図に表示されます。</p>
+  </div>
+
+  <div class="qa">
+    <p class="q">Q. 自分の記録は他の人に見られますか？</p>
+    <p class="a">A. 見られません。スポット・メモ・訪問記録・写真は、あなたの端末の中だけに保存されます。アカウント登録もありません。</p>
+  </div>
+
+  <div class="qa">
+    <p class="q">Q. 間違って登録したピンを消せますか？</p>
+    <p class="a">A. スポットの詳細画面から削除できます。</p>
+  </div>
+
+  <div class="qa">
+    <p class="q">Q. エリアパックを買ったのにピンが出ません。</p>
+    <p class="a">A. アプリを再起動してから、エリアパックの一覧にある「購入を復元する」を試してください。直らない場合は、購入時のApple IDでサインインしているか確認のうえ、下記のお問い合わせ先までご連絡ください。</p>
+  </div>
+
+  <div class="qa">
+    <p class="q">Q. 機種変更したら、購入したパックはどうなりますか？</p>
+    <p class="a">A. 同じApple IDであれば、エリアパックの一覧にある「購入を復元する」から取り戻せます。</p>
+  </div>
+
+  <div class="qa">
+    <p class="q">Q. 機種変更したら、スポットや訪問記録は引き継げますか？</p>
+    <p class="a">A. スポット・メモ・写真・訪問記録は端末内にのみ保存されるため、現在のところ新しい端末への引き継ぎ機能はありません。大切な記録は、写真などを端末の写真アプリ側にも残しておくことをおすすめします。</p>
+  </div>
+
+  <h2 id="contact">お問い合わせ</h2>
+  <div class="contact">
+    <p>不具合のご報告・ご質問は、下記のメールアドレスまでご連絡ください。</p>
+    <p class="addr"><a href="mailto:kurumii@muse.ai">kurumii@muse.ai</a></p>
+    <p>個人で開発・運営しているため、返信にお時間をいただく場合があります。</p>
+  </div>
+
+  <footer>
+    <p><a href="privacy.html">プライバシーポリシー</a></p>
+    <p>最終更新日：2026年12月10日</p>
+    <p>© Retol</p>
+  </footer>
+</main>
+</body>
+</html>
